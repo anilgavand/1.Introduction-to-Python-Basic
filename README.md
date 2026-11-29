@@ -1,7 +1,7 @@
 # 1. Introduction-to-Python-Basic
 <br>
 A beginner-friendly introduction to Python programming covering fundamental concepts, syntax, and practical coding examples. This repository is designed to build a strong foundation in Python for Data Science, Artificial Intelligence, and Supply Chain Management.
-
+<br>
 **Topics Covered**
 
 1. Introduction to Python
