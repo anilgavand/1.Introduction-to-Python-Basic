@@ -41,6 +41,5 @@ A beginner-friendly introduction to Python programming covering fundamental conc
 
 
 Objective: To develop strong Python programming fundamentals and gradually apply them to Data Science and Supply Chain Management.
-<img width="430" height="381" alt="image" src="https://github.com/user-attachments/assets/04202813-6b78-44c9-bf45-c1b774713f55" />
 
 
