@@ -4,7 +4,6 @@ Beginner-friendly Python programming fundamentals covering basic syntax, variabl
 <br>
 
 
-These are the following topics covered with days.
+<img width="430" height="381" alt="image" src="https://github.com/user-attachments/assets/04202813-6b78-44c9-bf45-c1b774713f55" />
 
-<img width="430" height="601" alt="image" src="https://github.com/user-attachments/assets/ad2639ab-9074-4cb0-899a-6d7a609e45e0" />
 
