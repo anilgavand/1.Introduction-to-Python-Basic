@@ -42,6 +42,6 @@ A beginner-friendly introduction to Python programming covering fundamental conc
 5. Build a foundation for advanced topics such as NumPy, Pandas, Data Analysis, and Machine Learning.
 
 
-Objective: To develop strong Python programming fundamentals and gradually apply them to Data Science and Supply Chain Management.
+**Objective:** To develop strong Python programming fundamentals and gradually apply them to Data Science and Supply Chain Management.
 
 
