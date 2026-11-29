@@ -4,6 +4,7 @@ A beginner-friendly introduction to Python programming covering fundamental conc
 
 <br>
 <br>
+
 **Topics Covered**
 
 1. Introduction to Python
