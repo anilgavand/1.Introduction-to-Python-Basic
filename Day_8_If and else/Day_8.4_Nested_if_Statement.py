@@ -1,5 +1,30 @@
 # Example 1: Nested If Statement
 
+
+# Entry Eligibility Checker
+
+print("Welcome to Check your Eligibility")
+
+# Step 1: Enter Age
+Age = int(input("Enter your Age: "))
+
+# Step 2: Age Verification (Outer Condition)
+if Age >= 18:
+
+    # Step 3: Enter ID Number
+    ID_Number = int(input("Enter your Numeric ID Number: "))
+
+    # Step 4: ID Verification (Inner Condition)
+    if ID_Number >= 2026 and ID_Number <= 98999:
+        print("You can enter to Vote")
+    else:
+        print("Wrong ID Number")
+
+else:
+    print("You are not eligible to enter")
+
+
+
 # Topic: Material Availability Check
 
 Available_Stock = int(input("Enter Available Material Stock: "))
@@ -42,3 +67,4 @@ if PO_Amount <= 100000:
 
 else:
     print("Higher-Level Approval Required")
+
