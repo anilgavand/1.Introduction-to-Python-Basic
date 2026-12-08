@@ -1,4 +1,5 @@
 # Python Functions
+
 '''
 Python Functions as per Following.
 

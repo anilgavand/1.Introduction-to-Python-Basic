@@ -1,5 +1,5 @@
           
-                 # Define functions (def,return)
+# Define functions (def,return)
 
 ''' Function : Its block of code that perform a Specfic Task.
 
@@ -20,17 +20,17 @@ Basic Concept:
 
 # Example 1.Function without Parameter
 
-# def greet():     #Variable or Parameter is blank in greet Function.
-#     print("Hello python Learner")
-#     print("Learning Function")
-# greet()
+def greet():     #Variable or Parameter is blank in greet Function.
+    print("Hello python Learner")
+    print("Learning Function")
+greet()
 
-# Example 1.Function with Parameter
+# Example 1.Function with Variable
 
-# def welcome(Name):
-#         print("Welcome to Goa : ",Name)
-#         print(type(Name))
-#         print(Name[0:13:2])
+def welcome(Name):
+        print("Welcome to Goa : ",Name)
+        print(type(Name))
+        print(Name[0:13:2])
 
 # welcome("Anil_Gavand")
 

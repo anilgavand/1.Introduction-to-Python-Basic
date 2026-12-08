@@ -1,7 +1,15 @@
              
-                        # return Function
+# return Function
 
 '''
+
+Difference between print and return function:
+
+The print function is used to display output on the console, while the return function is used
+to send a value back from a function to the caller.
+
+
+
 Return function: it used n function o send a result back to the place where 
 the function was called.
 
